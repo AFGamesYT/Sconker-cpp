@@ -1,15 +1,7 @@
 #include "raylib.h"
 #include <bits/stdc++.h>
 
-enum Level {
-    MAIN_MENU,
-    SAVE_POPUP,
-    GAME,
-    PAUSED_GAME,
-    SETTINGS,
-    EXIT_CONFIRMATION,
-    TEST // for beta, remove in release build
-};
+
 
 Level lastFrameLevel = MAIN_MENU;
 Level currentLevel = MAIN_MENU;
@@ -361,7 +353,7 @@ void drawButton(int id, Texture2D texture, Vector2 buttonPos, float startScale, 
 // draw levels
 
 void handleMenu() {
-    Vector2 scrDimensions = {GetScreenWidth(), GetScreenHeight()};
+    Vector2 scrDimensions = {(float)GetScreenWidth(), (float)GetScreenHeight()};
 
     // bg
     DrawTextureRec(textures[SKY_DAY], Rectangle{0, 0, scrDimensions.x, scrDimensions.y}, Vector2{0, 0}, WHITE);

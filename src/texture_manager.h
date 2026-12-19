@@ -1,0 +1,8 @@
+//
+// Created by afgames on 19.12.26.
+//
+
+#ifndef SCONKER_CPP_TEXTURE_MANAGER_H
+#define SCONKER_CPP_TEXTURE_MANAGER_H
+
+#endif //SCONKER_CPP_TEXTURE_MANAGER_H
